@@ -6,7 +6,7 @@
 
 If you have interacted with The Coffee House Assistant through WhatsApp and want your personal information deleted, you can request deletion by following these steps:
 
-1. Send an email to **[YOUR BUSINESS CONTACT EMAIL]**.
+1. Send an email to vishnurabani65@gmail.com
 2. Use the subject line: **Data Deletion Request**.
 3. Include your WhatsApp phone number with the country code so we can identify the relevant records.
 4. We will review your request and confirm when it has been processed.
